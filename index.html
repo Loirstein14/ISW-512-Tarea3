@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Documentación sobre Diseño Web Responsivo: Viewport, Media Queries, Grid View y Bootstrap 5">
+    <meta name="keywords" content="diseño responsivo, viewport, media queries, bootstrap 5, css grid">
+    <meta name="author" content="Luis">
+    <title>Diseño Web Responsivo | ISW-512 Tarea 3</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <!-- CSS Propio -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- INICIO Fondo Principal -->
+    <div id="fondo-principal">
+
+        <!-- INICIO Header -->
+        <header id="t3-header">
+
+            <!-- INICIO Carousel Bootstrap-->
+            <div id="headerCarousel" class="carousel slide t3-carousel" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="assets/img/camping-7856198_640.jpg" class="d-block w-100 t3-carousel-img" alt="Imagen referencial 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/img/full-moon-photo.jpg" class="d-block w-100 t3-carousel-img" alt="Imagen referencial 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/img/imagen.jpg" class="d-block w-100 t3-carousel-img" alt="Imagen referencial 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#headerCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#headerCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+            <!-- FIN Carousel Bootstrap -->
+
+            <!-- INICIO Texto o contenido relacionado -->
+            <div class="t3-header-text">
+                <h1 class="t3-header-title">Diseño Web Responsivo</h1>
+                <p>En la era digital actual, el diseño web responsivo se ha convertido en una herramienta fundamental para crear experiencias de usuario óptimas en cualquier dispositivo.</p>
+                <p>En esta página exploramos los pilares del diseño responsivo: <strong>Viewport</strong>, <strong>Media Queries</strong>, <strong>Grid View</strong> y <strong>Bootstrap 5</strong>.</p>
+                <p class="t3-header-meta">ISW-512 · Tarea 3 · Prof. Mit. Sergio González Salazar</p>
+            </div>
+            <!-- FIN Texto o contenido relacionado -->
+
+        </header>
+        <!-- FIN Header -->
+
+        <!-- INICIO Navegación Principal Bootstrap Navbar -->
+        <nav id="t3-nav" class="navbar navbar-expand-lg">
+            <div class="container-fluid t3-nav-container">
+                <a class="navbar-brand t3-nav-brand" href="#">ISW-512</a>
+                <button class="navbar-toggler t3-nav-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarPrincipal"
+                        aria-controls="navbarPrincipal"
+                        aria-expanded="false"
+                        aria-label="Abrir navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarPrincipal">
+                    <ul class="navbar-nav t3-nav-list">
+                        <li class="nav-item t3-nav-item"><a class="nav-link t3-nav-link" href="#responsivo">Diseño Responsivo</a></li>
+                        <li class="nav-item t3-nav-item"><a class="nav-link t3-nav-link" href="#viewport">Viewport</a></li>
+                        <li class="nav-item t3-nav-item"><a class="nav-link t3-nav-link" href="#mediaqueries">Media Queries</a></li>
+                        <li class="nav-item t3-nav-item"><a class="nav-link t3-nav-link" href="#bootstrap">Bootstrap 5</a></li>
+                        <li class="nav-item t3-nav-item"><a class="nav-link t3-nav-link" href="#galeria">Galería</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- FIN Navegación Principal Bootstrap Navbar -->
+
+        <!-- INICIO Contenido Principal -->
+        <div id="t3-contenido" class="container-fluid">
+            <div class="t3-layout">
+
+                <!-- INICIO Aside -->
+                <aside id="t3-aside">
+                    <h2 class="t3-aside-title">Temas</h2>
+                    <ul class="t3-aside-list">
+                        <li class="t3-aside-item"><a href="#responsivo">Diseño Responsivo</a></li>
+                        <li class="t3-aside-item"><a href="#viewport">Viewport</a></li>
+                        <li class="t3-aside-item"><a href="#mediaqueries">Media Queries</a></li>
+                        <li class="t3-aside-item"><a href="#bootstrap">Bootstrap 5</a></li>
+                        <li class="t3-aside-item"><a href="#galeria">Galería</a></li>
+                    </ul>
+                    <div class="t3-aside-dato">
+                        <p><strong>¿Sabías que?</strong></p>
+                        <p>Más del 60% del tráfico web mundial proviene de dispositivos móviles.</p>
+                    </div>
+                </aside>
+                <!-- FIN Aside -->
+
+                <!-- INICIO Main -->
+                <main id="t3-main">
+
+                    <!-- INICIO Article 1: Diseño Responsivo y Viewport -->
+                    <article id="responsivo" class="t3-article">
+                        <h2 class="t3-article-title">Diseño Web Responsivo y Viewport</h2>
+
+                        <section id="viewport" class="t3-section">
+                            <h3 class="t3-section-title">¿Qué es el Diseño Web Responsivo?</h3>
+                            <p>El <strong>diseño web responsivo</strong> es un enfoque que permite que un sitio web se adapte visualmente al dispositivo del usuario sin necesidad de versiones separadas. Sus tres pilares son las grillas fluidas, las imágenes flexibles y las media queries.</p>
+                            <p>Ethan Marcotte acuñó el término en 2010, y desde entonces se convirtió en el estándar de la industria para el desarrollo web moderno.</p>
+                        </section>
+
+                        <section class="t3-section">
+                            <h3 class="t3-section-title">El Viewport</h3>
+                            <p>El <strong>viewport</strong> es el área visible de una página web en el dispositivo. Sin configurarlo correctamente, los navegadores móviles reducen la página al ancho de un escritorio, causando zoom no deseado.</p>
+                            <div class="t3-code">
+                                <p class="t3-code-label">HTML — Meta Viewport</p>
+                                <pre>&lt;meta name="viewport"
+      content="width=device-width,
+               initial-scale=1.0"&gt;</pre>
+                            </div>
+                            <ul class="t3-feature-list">
+                                <li><strong>width=device-width:</strong> ajusta el ancho al ancho físico del dispositivo.</li>
+                                <li><strong>initial-scale=1.0:</strong> establece el nivel de zoom inicial en 100%.</li>
+                                <li>Sin este meta tag el diseño responsivo no funciona correctamente en móviles.</li>
+                            </ul>
+                        </section>
+                    </article>
+                    <!-- FIN Article 1: Diseño Responsivo y Viewport -->
+
+                    <!-- INICIO Article 2: Media Queries y Grid View -->
+                    <article id="mediaqueries" class="t3-article">
+                        <h2 class="t3-article-title">Media Queries y Grid View</h2>
+
+                        <section class="t3-section">
+                            <h3 class="t3-section-title">CSS3 Media Queries</h3>
+                            <p>Las <strong>Media Queries</strong> son reglas CSS que aplican estilos según las características del dispositivo como el ancho de pantalla u orientación. Son la base técnica del diseño responsivo.</p>
+                            <div class="t3-code">
+                                <p class="t3-code-label">CSS — Media Queries</p>
+                                <pre>/* Mobile First: estilos base para móvil */
+.t3-layout { display: block; }
+
+/* Tablet: 768px y más */
+@media (min-width: 768px) {
+  .t3-layout { display: flex; }
+}
+
+/* Desktop: 1024px y más */
+@media (min-width: 1024px) {
+  .t3-aside { width: 25%; }
+  .t3-main  { width: 75%; }
+}</pre>
+                            </div>
+                        </section>
+
+                        <section id="bootstrap" class="t3-section">
+                            <h3 class="t3-section-title">Bootstrap 5</h3>
+                            <p><strong>Bootstrap 5</strong> es el framework CSS más popular para desarrollar sitios responsivos. Provee un sistema de grilla de 12 columnas, componentes prediseñados y utilidades de flexbox.</p>
+
+                            <!-- INICIO Grid Bootstrap Demo -->
+                            <div class="t3-grid-demo">
+                                <p class="t3-code-label">Demo — Bootstrap Grid System</p>
+                                <div class="container-fluid">
+                                    <div class="row t3-grid-row">
+                                        <div class="col-12 col-md-4"><div class="t3-grid-cell">col-md-4</div></div>
+                                        <div class="col-12 col-md-4"><div class="t3-grid-cell">col-md-4</div></div>
+                                        <div class="col-12 col-md-4"><div class="t3-grid-cell">col-md-4</div></div>
+                                    </div>
+                                    <div class="row t3-grid-row">
+                                        <div class="col-12 col-md-6"><div class="t3-grid-cell t3-grid-cell-alt">col-md-6</div></div>
+                                        <div class="col-12 col-md-6"><div class="t3-grid-cell t3-grid-cell-alt">col-md-6</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- FIN Grid Bootstrap Demo -->
+
+                            <!-- INICIO Flex Bootstrap Demo -->
+                            <div class="t3-flex-demo">
+                                <p class="t3-code-label">Demo — Bootstrap Flex</p>
+                                <div class="d-flex justify-content-around align-items-center flex-wrap t3-flex-container">
+                                    <span class="t3-flex-item">Containers</span>
+                                    <span class="t3-flex-item">Grid System</span>
+                                    <span class="t3-flex-item">Flexbox</span>
+                                    <span class="t3-flex-item">Carousel</span>
+                                    <span class="t3-flex-item">Navbar</span>
+                                </div>
+                            </div>
+                            <!-- FIN Flex Bootstrap Demo -->
+
+                        </section>
+                    </article>
+                    <!-- FIN Article 2: Media Queries y Grid View -->
+
+                </main>
+                <!-- FIN Main -->
+
+            </div>
+        </div>
+        <!-- FIN Contenido Principal -->
+
+        <!-- INICIO Galería de imágenes -->
+        <section id="galeria" class="t3-galeria">
+            <div class="container-fluid">
+                <h2 class="t3-galeria-title">Galería</h2>
+                <div class="t3-galeria-grid">
+                    <figure class="t3-galeria-item">
+                        <img src="assets/img/camping-7856198_640.jpg" alt="Imagen 1 - Diseño Responsivo">
+                        <figcaption>Diseño Responsivo</figcaption>
+                    </figure>
+                    <figure class="t3-galeria-item">
+                        <img src="assets/img/full-moon-photo.jpg" alt="Imagen 2 - Viewport">
+                        <figcaption>Viewport</figcaption>
+                    </figure>
+                    <figure class="t3-galeria-item">
+                        <img src="assets/img/imagen.jpg" alt="Imagen 3 - Media Queries">
+                        <figcaption>Media Queries</figcaption>
+                    </figure>
+                    <figure class="t3-galeria-item">
+                        <img src="assets/img/sky-and-clouds-red-image_15684333.jpg" alt="Imagen 4 - Bootstrap 5">
+                        <figcaption>Bootstrap 5</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <!-- FIN Galería de imágenes -->
+
+    </div>
+    <!-- FIN Fondo Principal -->
+
+    <!-- INICIO Footer -->
+    <footer id="t3-footer">
+        <div class="t3-footer-content">
+            <div class="t3-footer-col">
+                <h3 class="t3-footer-brand">ISW-512</h3>
+                <p>Diseño de Aplicaciones Web</p>
+                <p>Universidad Técnica Nacional</p>
+            </div>
+            <div class="t3-footer-col">
+                <h4 class="t3-footer-subtitle">Temas documentados</h4>
+                <ul class="t3-footer-list">
+                    <li><a href="#responsivo">Diseño Responsivo</a></li>
+                    <li><a href="#viewport">Viewport</a></li>
+                    <li><a href="#mediaqueries">Media Queries</a></li>
+                    <li><a href="#bootstrap">Bootstrap 5</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="t3-footer-bottom">
+            <p>© 2025 · ISW-512 Tarea 3 · Prof. Mit. Sergio González Salazar</p>
+        </div>
+    </footer>
+    <!-- FIN Footer -->
+
+    <!-- Bootstrap 5 JS -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
